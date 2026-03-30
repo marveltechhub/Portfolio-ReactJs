@@ -1,0 +1,260 @@
+/* ============================================
+   EXPERIENCE SECTION STYLES
+   ============================================ */
+
+.experience {
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.experience-content {
+  position: relative;
+  z-index: 1;
+}
+
+.experience-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+/* Timeline Item */
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.timeline-item.left {
+  left: 0;
+  padding-right: 60px;
+}
+
+.timeline-item.right {
+  left: 50%;
+  padding-left: 60px;
+}
+
+/* Timeline Marker */
+.timeline-marker {
+  position: absolute;
+  top: 30px;
+  width: 20px;
+  height: 20px;
+  z-index: 1;
+}
+
+.timeline-item.left .timeline-marker {
+  right: -10px;
+}
+
+.timeline-item.right .timeline-marker {
+  left: -10px;
+}
+
+.marker-dot {
+  width: 20px;
+  height: 20px;
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  border: 4px solid var(--bg-primary);
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+}
+
+.marker-line {
+  position: absolute;
+  top: 50%;
+  width: 40px;
+  height: 2px;
+  background: var(--glass-border);
+}
+
+.timeline-item.left .marker-line {
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.timeline-item.right .marker-line {
+  left: 20px;
+  transform: translateY(-50%);
+}
+
+/* Timeline Content */
+.timeline-content {
+  padding: 30px;
+}
+
+.timeline-header {
+  margin-bottom: 16px;
+}
+
+.timeline-period {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary-light);
+  margin-bottom: 12px;
+}
+
+.timeline-role {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.timeline-company {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.company-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.company-location {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.timeline-description {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* Achievements */
+.timeline-achievements {
+  margin-bottom: 20px;
+}
+
+.timeline-achievements h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.timeline-achievements ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.timeline-achievements li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.timeline-achievements li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Technologies */
+.timeline-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-badge {
+  padding: 6px 12px;
+  background: rgba(236, 72, 153, 0.1);
+  border: 1px solid rgba(236, 72, 153, 0.2);
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 60px;
+    padding-right: 20px;
+  }
+  
+  .timeline-item.left,
+  .timeline-item.right {
+    left: 0;
+    padding-left: 60px;
+    padding-right: 20px;
+  }
+  
+  .timeline-item.left .timeline-marker,
+  .timeline-item.right .timeline-marker {
+    left: 10px;
+    right: auto;
+  }
+  
+  .timeline-item.left .marker-line,
+  .timeline-item.right .marker-line {
+    left: 20px;
+    right: auto;
+    width: 30px;
+  }
+  
+  .timeline-content {
+    padding: 24px;
+  }
+  
+  .timeline-role {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .timeline-item {
+    padding-left: 50px;
+    padding-right: 16px;
+  }
+  
+  .timeline-item.left,
+  .timeline-item.right {
+    padding-left: 50px;
+    padding-right: 16px;
+  }
+  
+  .timeline-content {
+    padding: 20px;
+  }
+}
